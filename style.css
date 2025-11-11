@@ -1,0 +1,125 @@
+/* ===============================
+   通用樣式設定
+   =============================== */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500&family=Poppins:wght@400;500;600&display=swap');
+
+body {
+  font-family: "Poppins", "Noto Sans TC", sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #333;
+  line-height: 1.8;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+.logo {
+  font-weight: 600;
+  font-size: 1.2rem;
+  text-transform: lowercase;
+  letter-spacing: 1px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+  margin: 0 15px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #777;
+}
+
+main {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+}
+
+h1, h2 {
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+footer {
+  text-align: center;
+  padding: 40px 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* ===============================
+   頁面個別底色
+   =============================== */
+.index-page { background-color: #E8EEF3; }      /* 淺灰藍 */
+.about-page { background-color: #F7EFE6; }      /* 淺杏色 */
+.portfolio-page { background-color: #EDF2E1; }  /* 淺米綠 */
+.faq-page { background-color: #F2E8EA; }        /* 淺粉灰 */
+.contact-page { background-color: #E9E6F7; }    /* 淺灰紫 */
+
+/* ===============================
+   區塊風格
+   =============================== */
+.section {
+  margin: 60px 0;
+}
+
+.section h2 {
+  border-bottom: 1px solid #aaa;
+  padding-bottom: 8px;
+  margin-bottom: 25px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.project {
+  background: rgba(255,255,255,0.5);
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+}
+/* ===============================
+   媒體展示區
+   =============================== */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.media-box {
+  background: rgba(255, 255, 255, 0.5);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.media-box:hover {
+  transform: translateY(-4px);
+}
+
+.media-box img,
+.media-box video {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
